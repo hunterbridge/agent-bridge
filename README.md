@@ -4,6 +4,8 @@
 
 Approval-first, local-only handoff packets between AI assistants. Arabic RTL and English.
 
+**Live demo:** https://hunterbridge.github.io/agent-bridge/
+
 Agent Bridge helps you move context and tasks between assistants — including closed personal assistants with no API — without sharing passwords, signing in for you, or auto-sending anything.
 
 > لا تعطِ مساعد ذكاء اصطناعي كلمة سر مساعد آخر. انقل حزمة منظمة تراجعها وتوافق عليها بنفسك.
